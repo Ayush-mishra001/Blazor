@@ -1,0 +1,11 @@
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\bin\Debug\net8.0\BlazorCRUDLibrary.deps.json
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\bin\Debug\net8.0\BlazorCRUDLibrary.dll
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\bin\Debug\net8.0\BlazorCRUDLibrary.pdb
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\BlazorCRUDLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\BlazorCRUDLibrary.AssemblyInfoInputs.cache
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\BlazorCRUDLibrary.AssemblyInfo.cs
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\BlazorCRUDLibrary.csproj.CoreCompileInputs.cache
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\BlazorCRUDLibrary.dll
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\refint\BlazorCRUDLibrary.dll
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\BlazorCRUDLibrary.pdb
+D:\DotNetCore\BlazorCrud\BlazorCRUDLibrary\obj\Debug\net8.0\ref\BlazorCRUDLibrary.dll
